@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Test Project</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 10px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .button:hover {
+            background-color: #0056b3;
+        }
+        .form-section {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 4px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="email"], textarea {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        .info {
+            background-color: #e7f3ff;
+            padding: 15px;
+            border-left: 4px solid #007bff;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>iText PDF Generator Test</h1>
+        
+        <div class="info">
+            <strong>License Info:</strong> Trial license valid until August 17, 2025<br>
+            <strong>Licensee:</strong> Shree Infotech - Jaykumar Vaghasiya
+        </div>
+        
+        <h2>Generate PDF Documents</h2>
+        
+        <p>Click the buttons below to generate different types of PDF documents:</p>
+        
+        <a href="generate-pdf" class="button">Generate Sample PDF</a>
+        <a href="generate-forms" class="button">Generate PDF Form</a>
+        
+        <div class="form-section">
+            <h3>Fill and Generate PDF Form</h3>
+            <form action="generate-forms" method="post">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone:</label>
+                    <input type="text" id="phone" name="phone" placeholder="Enter your phone number">
+                </div>
+                
+                <div class="form-group">
+                    <label for="comments">Comments:</label>
+                    <textarea id="comments" name="comments" placeholder="Enter your comments"></textarea>
+                </div>
+                
+                <button type="submit" class="button">Generate Filled PDF</button>
+            </form>
+        </div>
+        
+        <div class="info" style="margin-top: 30px;">
+            <strong>Available Features:</strong><br>
+            • PDF Core functionality<br>
+            • PDF XFA forms<br>
+            • PDF Sweep (redaction)<br>
+            • PDF OCR with Tesseract<br>
+            • PDF Optimizer<br>
+            • HTML to PDF conversion<br>
+            • Advanced Typography
+        </div>
+    </div>
+</body>
+</html>
